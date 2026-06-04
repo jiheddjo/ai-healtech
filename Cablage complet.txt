@@ -1,0 +1,106 @@
+Voici le schéma de câblage complet (Nano + TFT parallèle 8 bits ILI9341 + LM35 + MAX30100/MAX30102 + ESP‑01)
+
+
+
+1) TFT LCD ILI9341 
+
+schéma:
+[Nano]      [TFT LCD]
+D8   <----> D0
+D9   <----> D1
+D2   <----> D2
+D3   <----> D3
+D4   <----> D4
+D5   <----> D5
+D6   <----> D6
+D7   <----> D7
+
+A3   <----> CS
+A2   <----> RS (ou DC)
+A1   <----> WR
+A0   <----> RD
+
+RESET <----> RST
+5V    <----> VCC
+GND   <----> GND
+2) LM35DZ
+
+
+Câblage 
+
+schéma:
+[Nano]      [LM35DZ]
+A6   <----> VOUT
+5V   <----> VCC
+GND  <----> GND
+
+
+3) MAX30102 (I2C)
+Sur Nano :
+
+SDA = A4
+SCL = A5
+
+schéma:
+[Nano]        [MAX30102]
+A4 (SDA) <--> SDA
+A5 (SCL) <--> SCL
+3.3V     <--> VCC
+GND      <--> GND
+
+
+4) ESP‑01 (Wi‑Fi) + diviseur de tension
+Alimentation ESP‑01 (obligatoire)
+ESP‑01 VCC → 3.3V stable (≥ 300 mA)
+ESP‑01 GND → GND
+ESP‑01 EN/CH_PD → 3.3V
+ESP‑01 RST → 3.3V (pull-up)
+ESP‑01 GPIO0 → 3.3V (mode normal)
+ESP‑01 GPIO2 → 3.3V
+Liaisons série (croisées)
+Nano D1 (TX) → diviseur → ESP RX
+Nano D0 (RX) ← ESP TX (direct)
+GND commun Nano ↔ ESP
+Diviseur (Nano TX 5V → ESP RX 3.3V)
+R1=1k, R2=2k :
+
+schéma:
+
+Nano D1 (TX) ---- R1(1k) ----+-----> ESP RX
+                             |
+                            R2(2k)
+                             |
+Nano GND --------------------+-----> ESP GND
+
+
+5) Schéma global “tout ensemble” (résumé)
+
+schéma:
+ALIM 5V  --> Nano 5V
+GND      --> Nano GND ----------------------------------------------+
+                                                                    |
+REG 3.3V --> ESP VCC, ESP EN, ESP GPIO0, ESP GPIO2                  |
+REG 3.3V --> MAX30100/MAX30102 VCC                                   |
+GND      --> ESP GND, MAX GND, TFT GND, LM35 GND -------------------+
+
+TFT (parallèle):
+Nano D8..D9,D2..D7 + A0..A3 + RESET + 5V + GND  <--> TFT pins (comme tableau)
+
+LM35:
+Nano A7 <--> LM35 OUT
+Nano 5V <--> LM35 VCC
+Nano GND <--> LM35 GND
+
+MAX30102 (I2C):
+Nano A4(SDA) <--> SDA
+Nano A5(SCL) <--> SCL
+3.3V <--> VCC
+GND  <--> GND
+
+ESP-01 (UART matériel):
+Nano D1(TX) -> diviseur -> ESP RX
+Nano D0(RX) <- ESP TX
+GND commun
+2 rappels importants (sinon ça ne marche pas)
+ESP‑01 ne doit PAS être alimenté par le 3.3V du Nano (souvent insuffisant). Utilise un régulateur 3.3V externe + 100µF.
+Avec ESP‑01 sur D0/D1, pour téléverser un sketch sur le Nano : débranche l’ESP‑01 de D0/D1 pendant l’upload.
