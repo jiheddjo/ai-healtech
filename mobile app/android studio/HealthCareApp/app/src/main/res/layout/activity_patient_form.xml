@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout
+        android:padding="20dp" android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@+id/etNationalId" android:hint="Identité nationale" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etFirstName" android:hint="Prénom" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etSecondName" android:hint="Nom" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etEmail" android:hint="Email" android:inputType="textEmailAddress" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPassword" android:hint="Mot de passe" android:inputType="textPassword" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etGender" android:hint="Genre" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etBirthdate" android:hint="Date de naissance (YYYY-MM-DD)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etWeight" android:hint="Poids" android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etHeight" android:hint="Taille" android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etDoctorId" android:hint="ID du médecin" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etFirstEmergency" android:hint="Numéro urgence 1" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etSecondEmergency" android:hint="Numéro urgence 2" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etBloodType" android:hint="Groupe sanguin" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etBloodPressure" android:hint="Tension artérielle" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPregnant" android:hint="Enceinte (Y/N)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etLiver" android:hint="Foie (Y/N)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etDiabetes" android:hint="Diabète (Y/N)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button android:id="@+id/btnSubmitPatient" android:text="Enregistrer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"/>
+    </LinearLayout>
+</ScrollView>

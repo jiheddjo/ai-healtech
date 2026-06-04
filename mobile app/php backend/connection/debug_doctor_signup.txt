@@ -1,0 +1,117 @@
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+    [frist_name] => karim
+    [second_name] => bz
+    [email] => karim.bouzid@gmail.com
+    [password] => 12345678
+    [medical_id] => 321789
+    [hospital_clinic_id] => nh7418
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => bj1327
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => dh3452
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => dh3452
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => dh3452
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => dh3452
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => dh3452
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => ch
+    [medical_id] => 123456
+    [email] => bensalah.najoua@gmail.com
+    [hospital_clinic_id] => nh7418
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => najoua
+    [second_name] => bss
+    [medical_id] => 123456
+    [email] => njjj@gmail.com
+    [hospital_clinic_id] => hj5674
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => chh
+    [medical_id] => 123456
+    [email] => djochh@gmail.com
+    [hospital_clinic_id] => nh7418
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => chh
+    [medical_id] => 123456
+    [email] => djochh@gmail.com
+    [hospital_clinic_id] => nh7418
+)
+Array
+(
+    [password] => 12345678
+    [frist_name] => djo
+    [second_name] => chh
+    [medical_id] => 123457
+    [email] => djochh@gmail.com
+    [hospital_clinic_id] => nh7418
+)

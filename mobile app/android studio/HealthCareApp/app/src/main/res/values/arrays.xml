@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="severity_levels">
+        <item>Légère</item>
+        <item>Moyenne</item>
+        <item>Sévère</item>
+        <item>Très sévère</item>
+    </string-array>
+</resources>

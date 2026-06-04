@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Retour"
+                android:tint="@color/text_primary" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Envoyer symptômes"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Indiquez Oui ou Non pour chaque symptôme"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/card_bg">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Symptômes"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- 1. ulcère d'estomac -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="ulcère d'estomac" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgStomachUlcer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbStomachUlcerOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbStomachUlcerNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 2. brûlures d'estomac -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="brûlures d'estomac" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgHeartBurn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbHeartBurnOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbHeartBurnNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 3. vomissements -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="vomissements" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgVomiting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbVomitingOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbVomitingNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 4. nausées -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="nausées" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgNausea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbNauseaOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbNauseaNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 5. diarrhée -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="diarrhée" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgDiarrhea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbDiarrheaOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbDiarrheaNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 6. incontinence -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="incontinence" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgIncontinence" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbIncontinenceOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbIncontinenceNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 7. ballonnements -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="ballonnements" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgBloating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbBloatingOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbBloatingNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 8. constipation -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="constipation" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgConstipation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbConstipationOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbConstipationNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 9. saignement -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="saignement" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgBleeding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbBleedingOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbBleedingNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 10. toux -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="toux" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgCough" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbCoughOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbCoughNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 11. éternuements -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="éternuements" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgSneezing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbSneezingOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbSneezingNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 12. nez bouché -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="nez bouché" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgStuffyNose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbStuffyNoseOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbStuffyNoseNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 13. mal de gorge -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="mal de gorge" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgSoreThroat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbSoreThroatOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbSoreThroatNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 14. essoufflement -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="essoufflement" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgBreathlessness" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbBreathlessnessOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbBreathlessnessNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 15. mal de tête -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="mal de tête" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgHeadache" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbHeadacheOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbHeadacheNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 16. vertiges -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="vertiges" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgDizziness" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbDizzinessOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbDizzinessNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 17. courbatures -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="courbatures" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgBodyAches" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbBodyAchesOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbBodyAchesNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" />
+
+                <!-- 18. irritation cutanée -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="irritation cutanée" android:textSize="15sp" />
+                    <RadioGroup android:id="@+id/rgSkinIrritation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rbSkinIrritationOui" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Oui" android:layout_marginEnd="16dp" />
+                        <RadioButton android:id="@+id/rbSkinIrritationNon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Non" android:checked="true" />
+                    </RadioGroup>
+                </LinearLayout>
+
+
+
+
+                <Button
+                    android:id="@+id/btnSendSymptoms"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginTop="16dp"
+                    android:text="Envoyer les réponses"
+                    android:textAllCaps="false" />
+
+                <TextView
+                    android:id="@+id/tvHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="En cas d’urgence, contactez les urgences."
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

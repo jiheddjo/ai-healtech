@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="12dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <TextView android:id="@+id/tvName" android:textStyle="bold"
+        android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/tvDetails" android:textSize="12sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#555"/>
+
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end">
+        <Button android:id="@+id/btnEdit" android:text="Modifier"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10dp"/>
+        <Button android:id="@+id/btnDelete" android:text="Supprimer"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@android:color/holo_red_dark"/>
+    </LinearLayout>
+</LinearLayout>

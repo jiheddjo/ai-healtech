@@ -1,0 +1,40 @@
+Array
+(
+    [national_id] => 12345678
+    [first_emergency_number] => 99745321
+    [birthdate] => 2022-02-23
+    [gender] => male
+    [liver] => N
+    [weight] => 80
+    [blood_pressure] => Y
+    [doctor_id] => 1
+    [password] => 12345678
+    [blood_type] => A+
+    [second_name] => cherif
+    [second_emergency_number] => 54321896
+    [first_name] => jihed
+    [diabetes] => N
+    [email] => cherifjihed019@gmail.com
+    [height] => 187
+    [pregnant] => N
+)
+Array
+(
+    [national_id] => 12345678
+    [first_emergency_number] => 99745321
+    [birthdate] => 2022-02-23
+    [gender] => male
+    [liver] => N
+    [weight] => 80
+    [blood_pressure] => Y
+    [doctor_id] => 1
+    [password] => 12345678
+    [blood_type] => A+
+    [second_name] => cherif
+    [second_emergency_number] => 54321896
+    [first_name] => jihed
+    [diabetes] => N
+    [email] => cherifjihed019@gmail.com
+    [height] => 187
+    [pregnant] => N
+)
